@@ -15,7 +15,7 @@
   <defaultRunMode>ManagedApplication</defaultRunMode>
   <usePurposes>PersonalComputer</usePurposes>
   <scriptVariant>Russian</scriptVariant>
-  <defaultRoles>Role.Администратор</defaultRoles>
+  <defaultRoles>Role.ПолныеПрава</defaultRoles>
   <vendor>Нгуен Чонг Куан</vendor>
   <version>1.0.0.0</version>
   <usedMobileApplicationFunctionalities>
@@ -45,7 +45,16 @@
   <subsystems>Subsystem.Закупки</subsystems>
   <subsystems>Subsystem.НСИ</subsystems>
   <subsystems>Subsystem.Продажи</subsystems>
-  <roles>Role.Администратор</roles>
+  <roles>Role.ДобавлениеИзменениеДокументовПокупки</roles>
+  <roles>Role.ДобавлениеИзменениеДокументовПродажи</roles>
+  <roles>Role.ДобавлениеИзменениеКонтрагентов</roles>
+  <roles>Role.ДобавлениеИзменениеНСИ</roles>
+  <roles>Role.ЗапускВебКлиента</roles>
+  <roles>Role.ЗапускМобильногоКлиента</roles>
+  <roles>Role.ЗапускТонкогоКлиента</roles>
+  <roles>Role.ПолныеПрава</roles>
+  <roles>Role.СохранениеДанныхВывод</roles>
+  <roles>Role.ЧтениеНСИ</roles>
   <catalogs>Catalog.ДоговорыКонтрагентов</catalogs>
   <catalogs>Catalog.Контрагенты</catalogs>
   <catalogs>Catalog.Номенклатура</catalogs>

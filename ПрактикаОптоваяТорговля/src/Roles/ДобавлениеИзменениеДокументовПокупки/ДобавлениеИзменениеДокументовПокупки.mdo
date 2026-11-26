@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="42af36d2-aa9c-46b1-9899-2bdbddcfa109">
+  <name>ДобавлениеИзменениеДокументовПокупки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Добавление, изменение документов Покупки</value>
+  </synonym>
+</mdclass:Role>

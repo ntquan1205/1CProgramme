@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b79850f6-9d27-472a-9420-b71a33c00d07">
+  <name>СохранениеДанныхВывод</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сохранение данных вывод</value>
+  </synonym>
+</mdclass:Role>
