@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="90b26967-0132-4e9f-aa0b-90b4650d7847">
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ebdd25d9-e401-41e5-ae14-1a6a97a82c7d">
   <name>ЧтениеНСИ</name>
   <synonym>
     <key>ru</key>
